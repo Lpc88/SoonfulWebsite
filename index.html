@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soonful · Never forget another thing</title>
+  <meta name="description" content="Write it like you'd say it. Soonful remembers the people, plans and places in your notes, and reminds you at the right time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="wrap nav">
+  <a class="lockup" href="#" aria-label="Soonful home">
+    <svg class="symbol" viewBox="0 0 41 31" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M15.449 0H25.3044C29.4017 0 33.3313 1.62766 36.2285 4.52491C39.1258 7.42216 40.7534 11.3517 40.7534 15.449C40.7534 19.5463 39.1258 23.4759 36.2285 26.3731C33.3313 29.2704 29.4017 30.898 25.3044 30.898H15.449C11.3517 30.898 7.42216 29.2704 4.52491 26.3731C1.62766 23.4759 0 19.5463 0 15.449C0 11.3517 1.62766 7.42216 4.52491 4.52491C7.42216 1.62766 11.3517 0 15.449 0ZM8.73668 10.5188H32.0167C32.0167 13.6328 30.7904 16.6192 28.6075 18.8212C26.4245 21.0231 23.4638 22.2601 20.3767 22.2601C17.2896 22.2601 14.3289 21.0231 12.146 18.8212C9.96304 16.6192 8.73668 13.6328 8.73668 10.5188Z"/></svg>
+    <span class="wordmark">soonful</span>
+  </a>
+  <nav class="links">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a class="btn btn-ink btn-sm" href="#download">Download</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">Never forget another&nbsp;thing</p>
+    <h1 class="typed" id="typed" aria-label="Coffee with Alex tomorrow at 11 in Central Park. Bring his book."></h1>
+    <p class="lede">That’s the whole note. Soonful adds it to Alex’s profile, reminds you that morning and asks how it went the next&nbsp;day.</p>
+    <a class="btn btn-ink" id="download" href="#">Download for&nbsp;iPhone</a>
+  </section>
+
+  <!-- PHOTO -->
+  <section class="wrap">
+    <figure class="photo photo-hero">
+      <img src="assets/hero-cafe.jpg" alt="A woman smiling at her phone in a café">
+      <div class="note note-tl">
+        <span class="note-meta"><svg viewBox="0 0 41 31" aria-hidden="true"><use href="#sym"/></svg>Soonful · The day&nbsp;after</span>
+        <strong>How was coffee with&nbsp;Alex?</strong>
+        <span>Write what happened. It’s saved to Alex’s&nbsp;profile.</span>
+      </div>
+      <div class="note note-bl">
+        <span class="note-meta">Soonful · Today,&nbsp;10:00</span>
+        <strong>Coffee with Alex at 11, in Central&nbsp;Park.</strong>
+        <span>Bring his&nbsp;book.</span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section wrap" id="how">
+    <div class="head">
+      <h2>Just write. Soonful does <span class="m m-list">the&nbsp;rest.</span></h2>
+      <p class="sub">Type it the way you’d say it. Soonful marks the people, times, things and&nbsp;places.</p>
+      <ul class="pills">
+        <li>On-device AI</li><li>A profile for everyone</li><li>Follow-up reminders</li><li>iCloud sync</li><li>Calendar sync</li>
+      </ul>
+    </div>
+    <div class="frame">
+      <div class="marks">
+        <article class="mark-card">
+          <header><span class="tile tile-purple"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 13.7c2.9-.4 5.5 1.5 5.5 4.6"/></svg></span>People</header>
+          <p class="example"><span class="m m-person">Emma &amp;&nbsp;Jack</span></p>
+          <p>Underlined in purple. Added to their&nbsp;profile.</p>
+        </article>
+        <article class="mark-card">
+          <header><span class="tile tile-orange"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>Dates &amp;&nbsp;times</header>
+          <p class="example"><span class="m m-date">Friday at&nbsp;8<svg class="ring" viewBox="0 0 100 40" preserveAspectRatio="none"><ellipse cx="50" cy="20" rx="48" ry="17.5" pathLength="100"/></svg></span></p>
+          <p>Circled in orange. Sets a&nbsp;reminder.</p>
+        </article>
+        <article class="mark-card">
+          <header><span class="tile tile-lime"><svg viewBox="0 0 24 24"><path d="M4 7.5l1.6 1.6L8.6 6M11 7.5h9M4 15.5l1.6 1.6 3-3.1M11 15.5h9"/></svg></span>Lists</header>
+          <p class="example"><span class="m m-list">croissants</span></p>
+          <p>Swiped in lime. Becomes a&nbsp;checklist.</p>
+        </article>
+        <article class="mark-card">
+          <header><span class="tile tile-teal"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3"/><path d="M12 21V12"/></svg></span>Places</header>
+          <p class="example"><span class="m m-place">Central&nbsp;Park</span></p>
+          <p>Dotted in teal. Saved with the&nbsp;plan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REMEMBERS -->
+  <section class="section wrap">
+    <div class="head">
+      <h2>Remembers who and&nbsp;where.</h2>
+      <p class="sub">Write a name or place once. Next time, Soonful knows who and where you&nbsp;mean.</p>
+      <ul class="pills pills-icon">
+        <li><span class="dot tile-purple"></span>People you’ve written&nbsp;about</li>
+        <li><span class="dot tile-teal"></span>Places you’ve written&nbsp;about</li>
+        <li><span class="dot tile-orange"></span>Contacts, Calendar and&nbsp;Mail</li>
+      </ul>
+    </div>
+    <figure class="photo photo-wide">
+      <img src="assets/remembers-window.jpg" alt="A woman on a window sill smiling at her phone">
+      <div class="event">
+        <img class="avatar" src="assets/alex-avatar.png" alt="Alex">
+        <span><small>Tomorrow · 11:00</small><strong>Coffee with&nbsp;Alex</strong></span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="section wrap">
+    <div class="privacy">
+      <svg class="lock" viewBox="0 0 88 88" aria-hidden="true"><path d="M27 40V28a17 17 0 0 1 34 0v12" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none"/><rect x="17.5" y="40.5" width="53" height="41" rx="11" stroke="currentColor" stroke-width="9" fill="none"/><circle cx="44" cy="59" r="5.5" fill="currentColor"/></svg>
+      <h2><span class="m m-date">Private<svg class="ring" viewBox="0 0 100 40" preserveAspectRatio="none"><ellipse cx="50" cy="20" rx="48" ry="17.5" pathLength="100"/></svg></span> by&nbsp;design.</h2>
+      <p class="sub">Soonful’s AI runs on your iPhone, so your notes stay there. Nothing is uploaded or shared. With Pro, they sync through your iCloud&nbsp;account.</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="band" id="pricing">
+    <div class="section wrap">
+      <div class="head">
+        <h2>Start free. Pay when you’re&nbsp;sure.</h2>
+        <p class="sub">Your first 3 AI notes are free. After that, pick&nbsp;a&nbsp;plan.</p>
+      </div>
+      <div class="plans">
+        <article class="plan plan-free">
+          <h3>Free</h3>
+          <p class="price"><b>$0</b> to start</p>
+          <p class="anchor"></p>
+          <a class="btn btn-outline" href="#">Start free</a>
+          <p class="incl">Free includes:</p>
+          <ul><li><b>3 AI notes</b></li><li>Profiles &amp; Coming&nbsp;up</li><li>Follow-up reminders</li></ul>
+        </article>
+        <article class="plan plan-monthly">
+          <h3>Pro Monthly</h3>
+          <p class="price"><b>$9.99</b> per month</p>
+          <p class="anchor">$119.88 a year</p>
+          <a class="btn btn-ink" href="#">Go Pro monthly</a>
+          <p class="incl">Everything in Free, plus:</p>
+          <ul><li><b>Unlimited AI notes</b></li><li>iCloud sync</li><li>Apple Calendar events</li><li>Cancel anytime</li></ul>
+        </article>
+        <article class="plan plan-life">
+          <h3>Pro Lifetime <span class="badge">Best value</span></h3>
+          <p class="price"><b>$49.99</b> one time</p>
+          <p class="anchor"><span class="badge">Pays for itself in 5 months</span></p>
+          <a class="btn btn-lime" href="#">Get Lifetime</a>
+          <p class="incl">Everything in Pro Monthly, plus:</p>
+          <ul><li><b>Pay once, keep it forever</b></li><li>No subscription to manage</li></ul>
+        </article>
+      </div>
+      <p class="fine">Prices in US dollars. Pro Monthly renews until you cancel it in your App Store&nbsp;settings.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section wrap faq">
+    <div class="faq-head"><p class="eyebrow">Questions</p><h2>Before you&nbsp;start.</h2></div>
+    <div class="faq-list">
+      <details name="faq" open><summary>Where are my notes&nbsp;kept?</summary><p>On your iPhone. With Pro, they also sync through your iCloud&nbsp;account.</p></details>
+      <details name="faq"><summary>Does the AI send my notes&nbsp;anywhere?</summary><p>No. Soonful’s AI runs on your iPhone. Your notes aren’t sent to us or anyone&nbsp;else.</p></details>
+      <details name="faq"><summary>Does it work without&nbsp;internet?</summary><p>Yes. Everything runs on your iPhone. You only need internet to sync with&nbsp;iCloud.</p></details>
+      <details name="faq"><summary>What happens to my notes if I stop&nbsp;paying?</summary><p>Nothing. They stay on your&nbsp;iPhone.</p></details>
+      <details name="faq"><summary>How do I cancel Pro&nbsp;Monthly?</summary><p>Any time, in your App Store settings. It renews until you&nbsp;cancel.</p></details>
+      <details name="faq"><summary>Which plan should I&nbsp;pick?</summary><p>Start free. If you keep using it, Lifetime costs about the same as five months of&nbsp;Monthly.</p></details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap cta-wrap">
+    <div class="cta">
+      <svg class="cta-symbol" viewBox="0 0 41 31" aria-hidden="true"><use href="#sym"/></svg>
+      <h2>Never forget another&nbsp;thing.</h2>
+      <a class="btn btn-purple" href="#">Download for&nbsp;iPhone</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="pitch"><p>Made for the people<br>you care&nbsp;about.</p><a class="btn btn-lime btn-sm" href="#">Download for&nbsp;iPhone</a></div>
+      <div class="cols">
+        <div><h4>Product</h4><a href="#how">How it works</a><a href="#pricing">Pricing</a></div>
+        <div><h4>Legal</h4><a href="#">Privacy policy</a><a href="#">Terms</a></div>
+      </div>
+    </div>
+    <p class="big-word" aria-hidden="true">soonful</p>
+    <div class="foot-bottom"><span>© 2026 Soonful</span><span>Photos: Brooke Cagle on&nbsp;Unsplash</span></div>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sym" viewBox="0 0 41 31"><path fill="currentColor" fill-rule="evenodd" d="M15.449 0H25.3044C29.4017 0 33.3313 1.62766 36.2285 4.52491C39.1258 7.42216 40.7534 11.3517 40.7534 15.449C40.7534 19.5463 39.1258 23.4759 36.2285 26.3731C33.3313 29.2704 29.4017 30.898 25.3044 30.898H15.449C11.3517 30.898 7.42216 29.2704 4.52491 26.3731C1.62766 23.4759 0 19.5463 0 15.449C0 11.3517 1.62766 7.42216 4.52491 4.52491C7.42216 1.62766 11.3517 0 15.449 0ZM8.73668 10.5188H32.0167C32.0167 13.6328 30.7904 16.6192 28.6075 18.8212C26.4245 21.0231 23.4638 22.2601 20.3767 22.2601C17.2896 22.2601 14.3289 21.0231 12.146 18.8212C9.96304 16.6192 8.73668 13.6328 8.73668 10.5188Z"/></symbol>
+</svg>
+
+<script src="main.js"></script>
+</body>
+</html>
