@@ -170,7 +170,7 @@ h2 .m-list.drawn { background-size: 100% 100%; }
 .cols { display: flex; gap: 96px; }
 .cols div { display: flex; flex-direction: column; gap: 10px; font-size: 18px; }
 .cols h4 { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.5); font-weight: 600; margin-bottom: 6px; }
-.big-word { color: var(--lime); font-weight: 800; letter-spacing: -0.04em; font-size: clamp(96px, 25vw, 362px); line-height: .9; margin: 56px 0 40px; }
+.big-word { color: var(--lime); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(96px, 24.8vw, 357px); line-height: .9; margin: 56px 0 40px; }
 .foot-bottom { display: flex; justify-content: space-between; font-size: 15px; color: rgba(255,255,255,.6); }
 
 .price, .plan h3 { white-space: nowrap; }
