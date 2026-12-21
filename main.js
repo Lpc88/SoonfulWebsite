@@ -65,10 +65,24 @@
     scrollEls.forEach((n) => io.observe(n));
   }
 
+  let introDone = false;
   function finishIntro() {
+    if (introDone) return;
+    introDone = true;
     introEls.forEach(show);
     startScrollReveals();
   }
+
+  // If the visitor scrolls before the headline is finished, bring the page in right away.
+  // The headline keeps typing; nothing waits on it.
+  const SCROLL_KEYS = ["ArrowDown", "PageDown", "End", " ", "Spacebar"];
+  const onScrollIntent = (e) => {
+    if (e.type === "keydown" && !SCROLL_KEYS.includes(e.key)) return;
+    if (e.type === "wheel" && e.deltaY <= 0) return;
+    finishIntro();
+    ["scroll", "wheel", "touchmove", "keydown"].forEach((t) => window.removeEventListener(t, onScrollIntent));
+  };
+  ["scroll", "wheel", "touchmove", "keydown"].forEach((t) => window.addEventListener(t, onScrollIntent, { passive: true }));
 
   if (reduce) {
     steps.forEach((s) => { s.letters.forEach((l) => l.classList.add("on")); if (s.mark) s.mark.classList.add("drawn"); });
@@ -86,6 +100,7 @@
     if (s.mark) { const m = s.mark; setTimeout(() => m.classList.add("drawn"), t + 60); t += BREATH; }
   });
   setTimeout(finishIntro, t + 250);
+  if (window.scrollY > 0) finishIntro(); // reloaded part-way down the page
 })();
 
 // FAQ: answers slide open and closed; opening one question closes the one that was open.
