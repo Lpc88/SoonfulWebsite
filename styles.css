@@ -60,6 +60,8 @@ h2 { font-size: 64px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03e
 .typed { font-size: clamp(44px, 6.4vw, 85px); line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; min-height: 3.45em; max-width: 1240px; }
 .lede { color: var(--ink-2); max-width: 640px; }
 /* Headline letters: each one fades and settles in */
+.typed .w { display: inline-block; white-space: nowrap; }
+.typed .nw { white-space: nowrap; }
 .js .typed .ch { display: inline-block; opacity: 0; transform: translateY(.12em); filter: blur(6px); transition: opacity .55s cubic-bezier(.22,.61,.36,1), transform .55s cubic-bezier(.22,.61,.36,1), filter .55s ease; }
 .js .typed .ch.on { opacity: 1; transform: none; filter: none; }
 
@@ -117,6 +119,8 @@ h2 .m-list.drawn { background-size: 100% 100%; }
 .tile { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; }
 .tile svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .tile-lime svg { stroke: var(--ink); }
+.tile-sm { width: 28px; height: 28px; border-radius: 8px; flex: none; }
+.tile-sm svg { width: 16px; height: 16px; stroke-width: 2.2; }
 .tile-purple { background: #6B54F2; } .tile-orange { background: var(--orange); } .tile-lime { background: var(--lime-mark); } .tile-teal { background: var(--teal); }
 
 /* Privacy */

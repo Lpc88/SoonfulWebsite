@@ -29,15 +29,33 @@
     if (p.t === "\n") { el.appendChild(document.createElement("br")); return; }
     const host = document.createElement("span");
     if (p.m) host.className = "m m-" + p.m;
-    const letters = [...p.t].map((ch) => {
-      const s = document.createElement("span");
-      s.className = "ch";
-      s.textContent = ch === " " ? "\u00A0" : ch;
-      host.appendChild(s);
-      return s;
+    // Letters are grouped into words, so a line can only break between words, never inside one.
+    // A space keeps its beat in the rhythm (null) but is a plain, breakable space.
+    const letters = [];
+    p.t.split(/( )/).forEach((tok) => {
+      if (tok === "") return;
+      if (tok === " ") { host.appendChild(document.createTextNode(" ")); letters.push(null); return; }
+      const w = document.createElement("span");
+      w.className = "w";
+      [...tok].forEach((ch) => {
+        const s = document.createElement("span");
+        s.className = "ch";
+        s.textContent = ch;
+        w.appendChild(s);
+        letters.push(s);
+      });
+      host.appendChild(w);
     });
     if (p.m === "date") host.insertAdjacentHTML("beforeend", ring);
-    el.appendChild(host);
+    // Punctuation stays on the same line as the word before it.
+    if (/^[.,!?]$/.test(p.t) && el.lastChild && el.lastChild.nodeName !== "BR") {
+      const prev = el.lastChild, nw = document.createElement("span");
+      nw.className = "nw";
+      el.replaceChild(nw, prev);
+      nw.append(prev, host);
+    } else {
+      el.appendChild(host);
+    }
     steps.push({ letters, mark: p.m ? host : null });
   });
 
@@ -85,7 +103,7 @@
   ["scroll", "wheel", "touchmove", "keydown"].forEach((t) => window.addEventListener(t, onScrollIntent, { passive: true }));
 
   if (reduce) {
-    steps.forEach((s) => { s.letters.forEach((l) => l.classList.add("on")); if (s.mark) s.mark.classList.add("drawn"); });
+    steps.forEach((s) => { s.letters.forEach((l) => l && l.classList.add("on")); if (s.mark) s.mark.classList.add("drawn"); });
     introEls.forEach(show); scrollEls.forEach(show);
     document.querySelectorAll(".m").forEach((m) => m.classList.add("drawn"));
     return;
@@ -96,7 +114,7 @@
   const BREATH = 220;    // pause after a marked phrase while its mark draws
   let t = 450;
   steps.forEach((s) => {
-    s.letters.forEach((l) => { setTimeout(() => l.classList.add("on"), t); t += LETTER; });
+    s.letters.forEach((l) => { if (l) setTimeout(() => l.classList.add("on"), t); t += LETTER; });
     if (s.mark) { const m = s.mark; setTimeout(() => m.classList.add("drawn"), t + 60); t += BREATH; }
   });
   setTimeout(finishIntro, t + 250);
